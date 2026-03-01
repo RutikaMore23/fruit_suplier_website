@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Fruit Supplier</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+
+        /* Custom Horizontal Scrollbar for Gallery - Hidden */
+        .scrolling-wrapper {
+            display: flex;
+            flex-wrap: nowrap;
+            overflow-x: auto;
+            gap: 20px;
+            padding-bottom: 20px;
+            -webkit-overflow-scrolling: touch;
+            scrollbar-width: none;
+            /* For Firefox */
+            -ms-overflow-style: none;
+            /* For IE and Edge */
+        }
+
+        .scrolling-wrapper::-webkit-scrollbar {
+            display: none;
+            /* For Chrome, Safari and Opera */
+        }
+
+        .scrolling-card {
+            flex: 0 0 auto;
+            width: 280px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-success">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">FruitSupplier</a>
+            <div>
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="index.html#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="products.html">Products</a></li>
+                    <li class="nav-item"><a class="nav-link" href="index.html#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="text-center text-white p-5"
+        style="background:linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('images/hero.jpg') center/cover; min-height: 50vh; display: flex; flex-direction: column; justify-content: center;">
+        <h1>Your Trusted Fruit Supplier</h1>
+        <p>Delivering Fresh Fruits at Wholesale Prices</p>
+        <a href="products.html" class="btn btn-warning">Shop Now</a>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="container my-5">
+        <div class="row align-items-center">
+            <div class="col-md-6">
+                <!-- Using the generated about.png image -->
+                <img src="images/about.png" class="img-fluid rounded" alt="About Us">
+            </div>
+            <div class="col-md-6">
+                <h2>About Us</h2>
+                <p>We deliver fresh and quality food products for hotels, restaurants and businesses.</p>
+                <p>With years of experience in the wholesale fruit industry, we ensure that you get the best quality
+                    produce delivered right to your doorstep. We partner with local farmers and international suppliers
+                    to offer a diverse range of fruits.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="bg-light py-5">
+        <div class="container text-center">
+            <h2>Our Products</h2>
+            <div class="scrolling-wrapper mt-4 px-3">
+
+                <div class="card h-100 scrolling-card shadow-sm border-0">
+                    <img src="images/apple.jpg" class="card-img-top rounded-top" alt="Apples"
+                        style="height: 200px; object-fit: cover;">
+                    <div class="card-body d-flex flex-column bg-white">
+                        <h5 class="card-title text-success">Fresh Apples</h5>
+                        <p class="card-text text-muted">Crunchy, sweet, and locally sourced.</p>
+                    </div>
+                </div>
+
+                <div class="card h-100 scrolling-card shadow-sm border-0">
+                    <img src="images/mango.jpg" class="card-img-top rounded-top" alt="Mangoes"
+                        style="height: 200px; object-fit: cover;">
+                    <div class="card-body d-flex flex-column bg-white">
+                        <h5 class="card-title text-success">Juicy Mangoes</h5>
+                        <p class="card-text text-muted">Deliciously sweet and perfectly ripe.</p>
+                    </div>
+                </div>
+
+                <div class="card h-100 scrolling-card shadow-sm border-0">
+                    <img src="images/grapes.jpg" class="card-img-top rounded-top" alt="Grapes"
+                        style="height: 200px; object-fit: cover;">
+                    <div class="card-body d-flex flex-column bg-white">
+                        <h5 class="card-title text-success">Fresh Grapes</h5>
+                        <p class="card-text text-muted">Plump and sweet, perfect for snacking.</p>
+                    </div>
+                </div>
+
+                <div class="card h-100 scrolling-card shadow-sm border-0">
+                    <img src="images/orange.jpg" class="card-img-top rounded-top" alt="Oranges"
+                        style="height: 200px; object-fit: cover;">
+                    <div class="card-body d-flex flex-column bg-white">
+                        <h5 class="card-title text-success">Bright Oranges</h5>
+                        <p class="card-text text-muted">Packed with Vitamin C and citrusy goodness.</p>
+                    </div>
+                </div>
+
+                <div class="card h-100 scrolling-card shadow-sm border-0">
+                    <img src="images/banana.jpg" class="card-img-top rounded-top" alt="Bananas"
+                        style="height: 200px; object-fit: cover;">
+                    <div class="card-body d-flex flex-column bg-white">
+                        <h5 class="card-title text-success">Fresh Bananas</h5>
+                        <p class="card-text text-muted">Rich in potassium and perfect for a quick snack.</p>
+                    </div>
+                </div>
+
+                <div class="card h-100 scrolling-card shadow-sm border-0">
+                    <img src="images/guava.jpg" class="card-img-top rounded-top" alt="Guava"
+                        style="height: 200px; object-fit: cover;">
+                    <div class="card-body d-flex flex-column bg-white">
+                        <h5 class="card-title text-success">Sweet Guava</h5>
+                        <p class="card-text text-muted">Tropical delight, full of vitamins and fiber.</p>
+                    </div>
+                </div>
+
+                <div class="card h-100 scrolling-card shadow-sm border-0">
+                    <img src="images/kiwi.jpg" class="card-img-top rounded-top" alt="Kiwi"
+                        style="height: 200px; object-fit: cover;">
+                    <div class="card-body d-flex flex-column bg-white">
+                        <h5 class="card-title text-success">Zesty Kiwi</h5>
+                        <p class="card-text text-muted">Tangy and sweet, loaded with Vitamin C.</p>
+                    </div>
+                </div>
+
+                <div class="card h-100 scrolling-card shadow-sm border-0">
+                    <img src="images/papaya.jpg" class="card-img-top rounded-top" alt="Papaya"
+                        style="height: 200px; object-fit: cover;">
+                    <div class="card-body d-flex flex-column bg-white">
+                        <h5 class="card-title text-success">Ripe Papaya</h5>
+                        <p class="card-text text-muted">Sweet and delicious, great for digestion.</p>
+                    </div>
+                </div>
+
+                <div class="card h-100 scrolling-card shadow-sm border-0">
+                    <img src="images/pineapple.jpg" class="card-img-top rounded-top" alt="Pineapple"
+                        style="height: 200px; object-fit: cover;">
+                    <div class="card-body d-flex flex-column bg-white">
+                        <h5 class="card-title text-success">Fresh Pineapple</h5>
+                        <p class="card-text text-muted">Sweet, juicy, and refreshingly tropical.</p>
+                    </div>
+                </div>
+
+                <div class="card h-100 scrolling-card shadow-sm border-0">
+                    <img src="images/strawberry.jpg" class="card-img-top rounded-top" alt="Strawberries"
+                        style="height: 200px; object-fit: cover;">
+                    <div class="card-body d-flex flex-column bg-white">
+                        <h5 class="card-title text-success">Strawberries</h5>
+                        <p class="card-text text-muted">Bright, juicy and bursting with flavor.</p>
+                    </div>
+                </div>
+
+            </div>
+            <div class="mt-4">
+                <a href="products.html" class="btn btn-success">View All Products</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="container py-5 text-center">
+        <h2>Our Services</h2>
+        <div class="row mt-4">
+            <div class="col-md-4">
+                <div class="card p-3">
+                    <h5>Wholesale Supply</h5>
+                    <p>Bulk fruit supply for businesses.</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card p-3">
+                    <h5>Custom Orders</h5>
+                    <p>Customized fruit packages.</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card p-3">
+                    <h5>Fast Delivery</h5>
+                    <p>Quick and safe delivery.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="bg-light py-5">
+        <div class="container text-center">
+            <h2>Contact Us</h2>
+            <p>Get in touch with us for orders and inquiries.</p>
+            <div class="row mt-4">
+                <div class="col-md-5 text-start mb-4">
+                    <div class="card p-4 h-100 border-0 shadow-sm">
+                        <h4 class="mb-4">Get In Touch</h4>
+                        <p><strong><i class="bi bi-geo-alt-fill text-success me-2"></i> Address:</strong><br>
+                            123 Main Street<br>
+                            Suite 456<br>
+                            Cityville, ST 12345
+                        </p>
+                        <p><strong><i class="bi bi-telephone-fill text-success me-2"></i> Phone:</strong><br>
+                            +1 (555) 123-4567
+                        </p>
+                        <p><strong><i class="bi bi-envelope-fill text-success me-2"></i> Email:</strong><br>
+                            info@fruitsupplier.com
+                        </p>
+                    </div>
+                </div>
+                <div class="col-md-7 text-start">
+                    <div class="card p-4 border-0 shadow-sm">
+                        <form>
+                            <div class="mb-3">
+                                <label class="form-label">Name</label>
+                                <input type="text" class="form-control" placeholder="Enter your name">
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label">Email address</label>
+                                <input type="email" class="form-control" placeholder="Enter your email">
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label">Message</label>
+                                <textarea class="form-control" rows="4" placeholder="Enter your message"></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-success w-100">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-success text-white text-center p-3">
+        © 2026 FruitSupplier | Designed by Rutika More
+    </footer>
+
+</body>
+
+</html>
